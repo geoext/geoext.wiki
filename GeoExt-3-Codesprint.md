@@ -1,0 +1,54 @@
+##Idea
+
+GeoExt is based upon the frameworks ExtJS and OpenLayers. While GeoExt has been migrated to support 
+several ExtJS major versions (From 3 -> 4 -> 5) within the last years the OpenLayers support has been 
+more or less untouched (besides some minor upgrades). But in the mean time OpenLayers has been re-written
+in a version 3. This rewrite of OL implies a completely new designed code base and API, so the 
+current GeoExt version (2.x) is not compatible to OL3. Since OL3 is a great and popular mapping library with a
+ton of great features and a lot of users and application developers are showing a big interest 
+in OL3 the GeoExt developers would see a great benefit making GeoExt compatible to OL3. This
+would also guarantee the sustainability and ensure a contemporary ongoig of the GeoExt project. 
+
+As mentioned above OpenLayers 3 is a complete re-write and therfore the changes in GeoExt will be enormous
+and need to be settled on a well designed fundament. So the idea came up to organize a codesprint to ensure the GeoExt devs can meet each other in person and discuss and develop the base for the new "GeoExt 3".
+
+
+##Financing
+
+To run the sprint properly the GeoExt community needs some sponsorship. 
+Idea is to ask for some financial support by the FOSSGIS e.V. (German local chapter of OSGeo) and also 
+publish an official "Call for Sponsors".
+
+More information is following.
+
+
+##When?
+
+At the moment it is planned to do the sprint between 17th and 20th of June 2015.
+
+Detailed information follows, when the date is fixed.
+
+
+##Where?
+
+terrestris office rooms, [Pützchens Chaussee 56 in Bonn, Germany](http://apps.meggsimum.de/shareloc/share.html?zoom=17&X=7.139463270397631&Y=50.742075391158124&marker=50.742284162922545,7.139157498569931).
+
+
+##Who?
+
+Everybody who is interested in developing GeoExt is invited to participate. Remote work and communication 
+should also be possible via Skype, IRC, et. al.
+
+Please add yourself to the list if you are participating. 
+
+Participants:
+
+|   |on-site|days|need accomodation   |   |
+|---|---|---|---|---|
+|Till Adams (terrestris)  |   |   |   |   |
+|Bart van der Eijnden (boundless)   |   |   |   |   |
+|Marc Jansen (terrestris)   |   |   |   |   |
+|Christian Mayer (meggsimum.de)| x | all | x |   |
+|Kai Volland (terrestris)   |   |   |   |   |
+|Be the next !!!   |   |   |   |   |
+|  |   |   |   |   |
