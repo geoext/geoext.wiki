@@ -42,7 +42,7 @@ Participants:
 |   |on-site|days|need accomodation   |   |
 |---|---|---|---|---|
 |Till Adams (terrestris)  |   |   |   |   |
-|Bart van den Eijnden (Boundless)   | x | x | x | x |
+|Bart van den Eijnden (Boundless)   | x | all | x |  |
 |Marc Jansen (terrestris)   |   |   |   |   |
 |Christian Mayer (meggsimum.de)| x | all | x |   |
 |Kai Volland (terrestris)   |   |   |   |   |
