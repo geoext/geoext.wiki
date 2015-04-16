@@ -7,10 +7,9 @@ in a version 3. This rewrite of OL implies a completely new designed code base a
 current GeoExt version (2.x) is not compatible to OL3. Since OL3 is a great and popular mapping library with a
 ton of great features and a lot of users and application developers are showing a big interest 
 in OL3 the GeoExt developers would see a great benefit making GeoExt compatible to OL3. This
-would also guarantee the sustainability and ensure a contemporary ongoig of the GeoExt project. 
+would also guarantee the sustainability and ensure a contemporary ongoing of the GeoExt project. 
 
-As mentioned above OpenLayers 3 is a complete re-write and therfore the changes in GeoExt will be enormous
-and need to be settled on a well designed fundament. So the idea came up to organize a codesprint to ensure the GeoExt devs can meet each other in person and discuss and develop the base for the new "GeoExt 3".
+As mentioned above OpenLayers 3 is a complete re-write and therfore the changes in GeoExt will be enormous and need to be settled on a well designed foundation. So the idea came up to organize a codesprint to ensure the GeoExt devs can meet each other in person and discuss and develop the base for the new "GeoExt 3".
 
 
 ##Financing
@@ -36,8 +35,7 @@ terrestris office rooms, [Pützchens Chaussee 56 in Bonn, Germany](http://apps.m
 
 ##Who?
 
-Everybody who is interested in developing GeoExt is invited to participate. Remote work and communication 
-should also be possible via Skype, IRC, et. al.
+Everybody who is interested in developing GeoExt is invited to participate. Remote work and communication  should also be possible via Skype, IRC, et. al.
 
 Please add yourself to the list if you are participating. 
 
@@ -46,7 +44,7 @@ Participants:
 |   |on-site|days|need accomodation   |   |
 |---|---|---|---|---|
 |Till Adams (terrestris)  |   |   |   |   |
-|Bart van der Eijnden (boundless)   |   |   |   |   |
+|Bart van den Eijnden (Boundless)   | x | x | x | x |
 |Marc Jansen (terrestris)   |   |   |   |   |
 |Christian Mayer (meggsimum.de)| x | all | x |   |
 |Kai Volland (terrestris)   |   |   |   |   |
