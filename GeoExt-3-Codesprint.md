@@ -14,9 +14,7 @@ As mentioned above OpenLayers 3 is a complete re-write and therfore the changes 
 
 ##Financing
 
-To run the sprint properly the GeoExt community needs some sponsorship. 
-Idea is to ask for some financial support by the FOSSGIS e.V. (German local chapter of OSGeo) and also 
-publish an official "Call for Sponsors".
+To run the sprint properly the GeoExt community needs some sponsorship. We plan to publish an official "Call for Sponsors" and also to contact some customers and former sponsors if GeoExt.
 
 More information is following.
 
