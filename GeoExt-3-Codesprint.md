@@ -43,7 +43,7 @@ Participants:
 |---|---|---|---|---|
 |Till Adams (terrestris)  |  x | all  |   | no coding, only for organization |
 |Bart van den Eijnden (Boundless)   | x | all | x |  |
-|Marc Jansen (terrestris)   |   |   |   |   |
+|Marc Jansen (terrestris)   | x | all |   | (will possibly sleep at Tills home)  |
 |Christian Mayer (meggsimum.de)| x | all | x |   |
 |Kai Volland (terrestris)   |   |   |   |   |
 |Be the next !!!   |   |   |   |   |
