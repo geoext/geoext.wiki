@@ -14,9 +14,24 @@ As mentioned above OpenLayers 3 is a complete re-write and therfore the changes 
 
 ##Financing
 
-To run the sprint properly the GeoExt community needs some sponsorship. We plan to publish an official "Call for Sponsors" and also to contact some customers and former sponsors if GeoExt.
+To run the sprint properly the GeoExt community needs some sponsorship for food and accomodation of the sprinters.
+If you are interested in sponsoring the GeoExt 3 sprint you can transfer money to the bank account of the FOSSGIS e.V with the reference "GeoExt 3".
 
-More information is following.
+**Transfer data:**
+
+FOSSGIS e.V.: 
+
+Konto 415938026
+
+Mainzer Volksbank
+
+BLZ 551 900 00
+
+IBAN: DE93 5519 0000 0415 9380 26
+
+BIC: MVBM DE 55
+
+Reference "GeoExt 3"
 
 
 ##When?
