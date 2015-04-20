@@ -15,7 +15,9 @@ As mentioned above OpenLayers 3 is a complete re-write and therfore the changes 
 ##Financing
 
 To run the sprint properly the GeoExt community needs some sponsorship for food and accomodation of the sprinters.
-If you are interested in sponsoring the GeoExt 3 sprint you can transfer money to the bank account of the FOSSGIS e.V with the reference "GeoExt 3".
+If you are interested in sponsoring the GeoExt 3 sprint you can transfer money to the bank account of the FOSSGIS e.V with the reference "GeoExt 3". 
+
+For further information please contact Christian Mayer (chris--(at)--meggsimum--(dot)--de) or Till Adams (adams--(at)--terrestris--(dot)--de).
 
 **Transfer data:**
 
