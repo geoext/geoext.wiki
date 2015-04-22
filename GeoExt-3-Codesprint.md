@@ -38,9 +38,7 @@ Reference "GeoExt 3"
 
 ##When?
 
-At the moment it is planned to do the sprint between 17th and 20th of June 2015.
-
-Detailed information follows, when the date is fixed.
+Between 17th and 20th of June 2015.
 
 
 ##Where?
