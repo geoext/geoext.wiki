@@ -38,7 +38,7 @@ Reference "GeoExt 3"
 
 ##When?
 
-Between 17th and 20th of June 2015.
+From 17th to 20th of June 2015.
 
 
 ##Where?
@@ -59,7 +59,7 @@ Participants:
 |Till Adams (terrestris)  |  x | all  |   | no coding, only for organization |
 |Bart van den Eijnden (Boundless)   | x | all | x |  |
 |Marc Jansen (terrestris)   | x | all |   | (will possibly sleep at Tills home)  |
-|Christian Mayer (meggsimum.de)| x | all | x |   |
+|Christian Mayer (meggsimum)| x | all | x |   |
 |Kai Volland (terrestris)   |   |   |   |   |
 |Be the next !!!   |   |   |   |   |
 |  |   |   |   |   |
