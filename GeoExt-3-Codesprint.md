@@ -38,7 +38,7 @@ Reference "GeoExt 3"
 
 ##When?
 
-From 17th to 20th of June 2015.
+From 17th to 19th of June 2015.
 
 
 ##Where?
