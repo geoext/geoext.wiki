@@ -57,10 +57,10 @@ Participants:
 |   |on-site|days|need accomodation   |   |
 |---|---|---|---|---|
 |Till Adams (terrestris)  |  x | all  |   | no coding, only for organization |
-|Bart van den Eijnden (Boundless)   | x | all | x |  |
+|Bart van den Eijnden (Boundless)   |  | all | x |  |
 |Marc Jansen (terrestris)   | x | all |   | (will possibly sleep at Tills home)  |
 |Christian Mayer (meggsimum)| x | all | x |   |
 |Kai Volland (terrestris)   |   |   |   |   |
-|Lars-Christian Timm (ISB AG)   |   | all |  |   |
+|Lars-Christian Timm (ISB AG) | x | all |  |   |
 |Be the next !!!   |   |   |   |   |
 |  |   |   |   |   |
