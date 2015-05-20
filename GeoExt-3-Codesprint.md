@@ -61,5 +61,6 @@ Participants:
 |Marc Jansen (terrestris)   | x | all |   | (will possibly sleep at Tills home)  |
 |Christian Mayer (meggsimum)| x | all | x |   |
 |Kai Volland (terrestris)   |   |   |   |   |
+|Lars-Christian Timm (ISB AG)   |   | all |  |   |
 |Be the next !!!   |   |   |   |   |
 |  |   |   |   |   |
