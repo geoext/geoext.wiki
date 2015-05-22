@@ -11,6 +11,20 @@ would also guarantee the sustainability and ensure a contemporary ongoing of the
 
 As mentioned above OpenLayers 3 is a complete re-write and therfore the changes in GeoExt will be enormous and need to be settled on a well designed foundation. So the idea came up to organize a codesprint to ensure the GeoExt devs can meet each other in person and discuss and develop the base for the new "GeoExt 3".
 
+##Sponsors
+The following agencies and companies are sponsoring this codesprint either by providing developer manpower or by money donations. 
+
+**[ISB AG](http://www.isb-ag.de/)**
+
+**[Landesamt für Geoinformation und Landentwicklung Baden Württemberg](http://www.lgl-bw.de/lgl-internet/opencms/de/index.html)**
+
+**[meggsimum](http://www.meggsimum.de)**
+
+**[terrestris GmbH & Co. KG](http://www.terrestris.de/)**
+
+_**Thank you for supporting GeoExt!**_
+
+If you are also interested in sponsoring this codesprint see the next section below.
 
 ##Financing
 
