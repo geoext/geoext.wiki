@@ -78,5 +78,5 @@ Participants:
 |Christian Mayer (meggsimum)| x | all | x |   |
 |Kai Volland (terrestris)   |   |   |   |   |
 |Lars-Christian Timm (ISB AG) | x | all |  |   |
-|Be the next !!!   |   |   |   |   |
+|Thanassis Mantes (Greece, web mapping enthusiast)   |   | all  |   |   |
 |  |   |   |   |   |
