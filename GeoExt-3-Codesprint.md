@@ -14,6 +14,8 @@ As mentioned above OpenLayers 3 is a complete re-write and therfore the changes 
 ##Sponsors
 The following agencies and companies are sponsoring this codesprint either by providing developer manpower or by money donations (alphabetical order): 
 
+**[Boundless](http://boundlessgeo.com/)**
+
 **[Compass Informatics Ltd](http://www.compass.ie/)**
 
 **[ISB AG](http://www.isb-ag.de/)**
@@ -73,7 +75,7 @@ Participants:
 |   |on-site|days|need accomodation   |   |
 |---|---|---|---|---|
 |Till Adams (terrestris)  |  x | all  |   | no coding, only for organization |
-|Bart van den Eijnden (Boundless)   |  | all | x |  |
+|Bart van den Eijnden (Boundless)   |  | all |  |  |
 |Marc Jansen (terrestris)   | x | all |   | (will possibly sleep at Tills home)  |
 |Christian Mayer (meggsimum)| x | all | x |   |
 |Kai Volland (terrestris)   |   |   |   |   |
