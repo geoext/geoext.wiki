@@ -90,19 +90,25 @@ The sprinters will be available at the GeoExt IRC channel
 
 At the beginning of the sprint (ca. 09:30 h CEST on 17th of June) the sprinters will also connect via Skype. Connection details will be announced by the above mentioned IRC chat.
 
+####What do we have / what do you need?
+   - You should bring your own computer
+   - We have a full appointed conference room with WIFI, presentation screen, chairs and desks, etc.
+   - We will offer some snacks for lunch
+   - Water and coffee will be available during the sprint
+
 #### Social evening
 
 We'll dine and drink at [Brauhaus Bönnsch](http://www.boennsch.de/), on Thursday, the 18th. The party starts at 20:00h. [Show location on a map...](http://apps.meggsimum.de/shareloc/share.html?zoom=19&X=7.097192902543729&Y=50.736908570535036&bgLayer=osm.base&marker=50.736842367111535,7.097337741830536)
 
-###How to reach the sprint
+####How to reach the sprint
 
-####by bus (from Bonn Main Station)
+#####by bus (from Bonn Main Station)
    - The bus station is on the opposite side of the main station approx. 200m on the right
    - Take Line 608 (direction "Birlinghoven") or line 609 (direction "Holzlar Gielgen")
    - Get off at bus stop 'Röhfeldstraße Ost'
    - The office rooms (house number 56) are directly at the bus stop
 
-####by car (from direction Cologne)
+#####by car (from direction Cologne)
    - Follow the A555 until the exit 6 and go towards Siegburg / A565 to the A565
    - After about 5 km turn off at exit 1-Beuel on the A59 towards Königswinter
    - Leave A59 at exit 41 towards Siegburgerstraße / L83
@@ -111,7 +117,7 @@ We'll dine and drink at [Brauhaus Bönnsch](http://www.boennsch.de/), on Thursda
    - After 600m turn left onto the Pützchens Chaussee / K8
    - The office rooms (house number 56) are located after about 300 meters on the right
 
-####by car (from direction  Ruhrgebiet, Frankfurt, Siegburg)
+#####by car (from direction  Ruhrgebiet, Frankfurt, Siegburg)
    - Take the A59 and take the exit 41 towards Siegburgerstraße / L83
    - Keep right at the fork and follow the signs to the city of Bonn-Beuel
    - After 200m turn into the Siegburgerstraße / L83
