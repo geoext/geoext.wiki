@@ -61,7 +61,7 @@ terrestris office rooms, [Pützchens Chaussee 56 in Bonn, Germany](http://apps.m
 
 ## Social evening
 
-We'll dine and drink at [Brauhaus Bönsch](http://www.boennsch.de/), on Thursday, the 18th. The party starts at 20:00h. [Show on a map...](http://apps.meggsimum.de/shareloc/share.html?zoom=19&X=7.097192902543729&Y=50.736908570535036&bgLayer=osm.base&marker=50.736842367111535,7.097337741830536)
+We'll dine and drink at [Brauhaus Bönnsch](http://www.boennsch.de/), on Thursday, the 18th. The party starts at 20:00h. [Show location on a map...](http://apps.meggsimum.de/shareloc/share.html?zoom=19&X=7.097192902543729&Y=50.736908570535036&bgLayer=osm.base&marker=50.736842367111535,7.097337741830536)
 
 ##Who?
 
