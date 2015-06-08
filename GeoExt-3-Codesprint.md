@@ -39,24 +39,19 @@ For further information please contact Christian Mayer (chris--(at)--meggsimum--
 
 **Transfer data:**
 
+```
 FOSSGIS e.V.: 
-
 Konto 415938026
-
 Mainzer Volksbank
-
 BLZ 551 900 00
-
 IBAN: DE93 5519 0000 0415 9380 26
-
 BIC: MVBM DE 55
-
 Reference "GeoExt 3"
-
+```
 
 ##When?
 
-From 17th to 19th of June 2015.
+From 17th to 19th of June 2015, We'll start at 9 in the morning.
 
 
 ##Where?
@@ -78,7 +73,8 @@ Participants:
 |Bart van den Eijnden (Boundless)   |  | all |  |  |
 |Marc Jansen (terrestris)   | x | all |   | (will possibly sleep at Tills home)  |
 |Christian Mayer (meggsimum)| x | all | x |   |
-|Kai Volland (terrestris)   |   |   |   |   |
+|Kai Volland (terrestris)   | x | all |   |   |
+|Johannes Weskamm (terrestris)   | x | all  |   |   |
 |Lars-Christian Timm (ISB AG) | x | all |  |   |
 |Thanassis Mantes (Greece, web mapping enthusiast)   |   | all  |   |   |
 |  |   |   |   |   |
