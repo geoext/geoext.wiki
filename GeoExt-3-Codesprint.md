@@ -58,6 +58,9 @@ From 17th to 19th of June 2015, We'll start at 9 in the morning.
 
 terrestris office rooms, [Pützchens Chaussee 56 in Bonn, Germany](http://apps.meggsimum.de/shareloc/share.html?zoom=17&X=7.139463270397631&Y=50.742075391158124&marker=50.742284162922545,7.139157498569931).
 
+## Social evening
+
+We'll dine and drink at [Brauhaus Bönsch](http://www.boennsch.de/), on Thursday, the 18th. The party starts at 20:00h. 
 
 ##Who?
 
