@@ -82,6 +82,18 @@ Participants:
 
 ##Organizational Hints
 
+####Connect to the sprint remotely
+The sprinters will be available at the GeoExt IRC channel
+
+   - Server: irc.freenode.net
+   - Channel: #geoext
+
+At the beginning of the sprint (ca. 09:30 h CEST on 17th of June) the sprinters will also connect via Skype. Connection details will be announced by the above mentioned IRC chat.
+
+#### Social evening
+
+We'll dine and drink at [Brauhaus Bönnsch](http://www.boennsch.de/), on Thursday, the 18th. The party starts at 20:00h. [Show location on a map...](http://apps.meggsimum.de/shareloc/share.html?zoom=19&X=7.097192902543729&Y=50.736908570535036&bgLayer=osm.base&marker=50.736842367111535,7.097337741830536)
+
 ###How to reach the sprint
 
 ####by bus (from Bonn Main Station)
@@ -105,15 +117,3 @@ Participants:
    - After 200m turn into the Siegburgerstraße / L83
    - After 600m turn left onto the Pützchens Chaussee / K8
    - The office rooms (house number 56) are located after about 300 meters on the right
-
-####Connect to the sprint remotely
-The sprinters will be available at the GeoExt IRC channel
-
-   - Server: irc.freenode.net
-   - Channel: #geoext
-
-At the beginning of the sprint (ca. 09:30 h CEST on 17th of June) the sprinters will also connect via Skype. Connection details will be announced by the above mentioned IRC chat.
-
-#### Social evening
-
-We'll dine and drink at [Brauhaus Bönnsch](http://www.boennsch.de/), on Thursday, the 18th. The party starts at 20:00h. [Show location on a map...](http://apps.meggsimum.de/shareloc/share.html?zoom=19&X=7.097192902543729&Y=50.736908570535036&bgLayer=osm.base&marker=50.736842367111535,7.097337741830536)
