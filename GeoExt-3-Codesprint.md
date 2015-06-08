@@ -52,7 +52,7 @@ Reference "GeoExt 3"
 
 ##When?
 
-From 17th to 19th of June 2015, We'll start at 9 in the morning.
+From 17th to 19th of June 2015, We'll start at 09:00 h (CEST) in the morning.
 
 
 ##Where?
@@ -62,7 +62,7 @@ terrestris office rooms, [Pützchens Chaussee 56 in Bonn, Germany](http://apps.m
 
 ##Who?
 
-Everybody who is interested in developing GeoExt is invited to participate. Remote work and communication  should also be possible via Skype, IRC, et. al.
+Everybody who is interested in developing GeoExt is invited to participate. Remote work and communication  should also be possible via Skype, IRC, et. al. (See section ['Organizational Hints'](https://github.com/geoext/geoext3/wiki/GeoExt-3-Codesprint#organizational-hints))
 
 Please add yourself to the list if you are participating. 
 
