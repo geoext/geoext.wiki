@@ -77,7 +77,7 @@ Participants:
 |Till Adams (terrestris)  |  x | all  |   | no coding, only for organization |
 |Bart van den Eijnden (Boundless)   |  | all |  |  |
 |Marc Jansen (terrestris)   | x | all |   | (will possibly sleep at Tills home)  |
-|Christian Mayer (meggsimum)| x | all | x |   |
+|Christian Mayer (meggsimum)| x | all | x | accomodation organized |
 |Kai Volland (terrestris)   | x | all |   |   |
 |Johannes Weskamm (terrestris)   | x | all  |   |   |
 |Lars-Christian Timm (ISB AG) | x | all |  |   |
