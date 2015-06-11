@@ -81,7 +81,7 @@ Participants:
 |Kai Volland (terrestris)   | x | all |   |   |
 |Johannes Weskamm (terrestris)   | x | all  |   |   |
 |Lars-Christian Timm (ISB AG) | x | all |  |   |
-|Benjamin Thurm (???) | x | all |  |   |
+|Benjamin Thurm (???) | x | all | x | accomodation privately organized  |
 |Thanassis Mantes (Greece, web mapping enthusiast)   |   | all  |   |   |
 |  |   |   |   |   |
 
