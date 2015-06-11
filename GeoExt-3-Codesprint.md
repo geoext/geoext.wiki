@@ -109,6 +109,8 @@ Participants:
 
 ### 2015-06-19
 * Organize Teams
+* Work
+* Summarize daily efforts, plan next day
 * Discuss roadmap and create todolist
 
 
