@@ -89,6 +89,7 @@ Participants:
 
 * Lower the participation barrier
 * Identify common development targets
+* Write Code
 * Develop rough roadmap
 
 ## Topics
