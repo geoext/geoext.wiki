@@ -14,6 +14,8 @@ As mentioned above OpenLayers 3 is a complete re-write and therfore the changes 
 ##Sponsors
 The following agencies and companies are sponsoring this codesprint either by providing developer manpower or by money donations (alphabetical order): 
 
+**[Bistum Eichstätt](http://www.bistum-eichstaett.de/)**
+
 **[Boundless](http://boundlessgeo.com/)**
 
 **[Compass Informatics Ltd](http://www.compass.ie/)**
@@ -21,6 +23,8 @@ The following agencies and companies are sponsoring this codesprint either by pr
 **[ISB AG](http://www.isb-ag.de/)**
 
 **[Landesamt für Geoinformation und Landentwicklung Baden Württemberg](http://www.lgl-bw.de/lgl-internet/opencms/de/index.html)**
+
+**[Landplan AG](http://landplan.ch/)**
 
 **[meggsimum](http://www.meggsimum.de)**
 
