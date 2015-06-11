@@ -77,6 +77,7 @@ Participants:
 |Kai Volland (terrestris)   | x | all |   |   |
 |Johannes Weskamm (terrestris)   | x | all  |   |   |
 |Lars-Christian Timm (ISB AG) | x | all |  |   |
+|Benjamin Thurm (???) | x | all |  |   |
 |Thanassis Mantes (Greece, web mapping enthusiast)   |   | all  |   |   |
 |  |   |   |   |   |
 
@@ -93,7 +94,7 @@ Participants:
 * Package structure (Sencha, Node)
 * Development setup (Git, NPM, Sencha, ..)
 * Organize Teams
-* Work ;)
+* Work
 * Summarize daily efforts, plan next day
 
 ### 2015-06-18
