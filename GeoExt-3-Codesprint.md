@@ -80,6 +80,33 @@ Participants:
 |Thanassis Mantes (Greece, web mapping enthusiast)   |   | all  |   |   |
 |  |   |   |   |   |
 
+##Objectives
+
+* Lower the participation barrier
+* Identify common development targets
+* Develop rough roadmap
+
+## Topics
+### 2015-06-17
+* Discuss objectives
+* Present current state of KaiVolland fork
+* Package structure (Sencha, Node)
+* Development setup (Git, NPM, Sencha, ..)
+* Organize Teams
+* Work ;)
+* Summarize daily efforts, plan next day
+
+### 2015-06-18
+* Organize Teams
+* Work
+* Summarize daily efforts, plan next day
+* Social Evening
+
+### 2015-06-19
+* Organize Teams
+* Discuss roadmap and create todolist
+
+
 ##Organizational Hints
 
 ####Connect to the sprint remotely
