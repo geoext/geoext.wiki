@@ -83,7 +83,7 @@ Participants:
 |Lars-Christian Timm (ISB AG) | x | all |  |   |
 |Benjamin Thurm (???) | x | all | x | accomodation privately organized  |
 |Thanassis Mantes (Greece, web mapping enthusiast)   |   | all  |   |   |
-|  |   |   |   |   |
+|Thomas Wanderer (???)  | x | 18/06 & 19/06  |   |   |
 
 ##Objectives
 
