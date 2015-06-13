@@ -91,10 +91,12 @@ Participants:
 * Identify common development targets
 * Write Code
 * Develop rough roadmap
+* Design a solid foundation for GeoExt 3
 
 ## Topics
 ### 2015-06-17
 * Discuss objectives
+* Discuss Licensing
 * Present current state of KaiVolland fork
 * Package structure (Sencha, Node)
 * Development setup (Git, NPM, Sencha, ..)
@@ -111,8 +113,8 @@ Participants:
 ### 2015-06-19
 * Organize Teams
 * Work
-* Summarize daily efforts, plan next day
-* Discuss roadmap and create todolist
+* Summarize daily efforts
+* Discuss roadmap and create todo-list
 
 
 ##Organizational Hints
