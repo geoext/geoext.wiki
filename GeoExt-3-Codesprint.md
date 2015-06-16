@@ -75,7 +75,7 @@ Participants:
 |                                  | username    |on-site|days |need accomodation   | Notes           |
 |----------------------------------|------------ |-------|-----|--------------------|-----------------|
 | Till Adams (terrestris)          | @tilladams  | x     | all |   | no coding, only for organization |
-| Bart van den Eijnden (Boundless) | @bartvde    |       | all |   |                                  |
+| Bart van den Eijnden (Boundless) | @bartvde    | x     | all |   |                                  |
 | Marc Jansen (terrestris)         | @marcjansen | x     | all | x | accomodation privately organized |
 | Christian Mayer (meggsimum)      | @chrismayer | x     | all | x | accomodation organized           |
 | Kai Volland (terrestris)         | @KaiVolland | x     | all |   |                                  |
@@ -83,8 +83,8 @@ Participants:
 | Lars-Christian Timm (ISB AG)     |             | x     | all |   |                                  |
 | Benjamin Thurm                   | @bentrm     | x     | all | x | accomodation privately organized |
 | Thanassis Mantes <br>
-  (Greece, web mapping enthusiast) |             |       | all |   |                                  |
-| Thomas Wanderer (DLR)            |             | x     |17/18|   |                                  |
+  (Greece, web mapping enthusiast) | @mantesat   |       | all |   |                                  |
+| Thomas Wanderer (DLR)            | @wandth     | x     |17/18|   |                                  |
 
 ##Objectives
 
