@@ -72,18 +72,19 @@ Please add yourself to the list if you are participating.
 
 Participants:
 
-|   |on-site|days|need accomodation   |   |
-|---|---|---|---|---|
-|Till Adams (terrestris)  |  x | all  |   | no coding, only for organization |
-|Bart van den Eijnden (Boundless)   |  | all |  |  |
-|Marc Jansen (terrestris)   | x | all |   | (will possibly sleep at Tills home)  |
-|Christian Mayer (meggsimum)| x | all | x | accomodation organized |
-|Kai Volland (terrestris)   | x | all |   |   |
-|Johannes Weskamm (terrestris)   | x | all  |   |   |
-|Lars-Christian Timm (ISB AG) | x | all |  |   |
-|Benjamin Thurm (???) | x | all | x | accomodation privately organized  |
-|Thanassis Mantes (Greece, web mapping enthusiast)   |   | all  |   |   |
-|Thomas Wanderer (DLR)  | x | 17/06 & 18/06  |   |   |
+|                                  | username    |on-site|days |need accomodation   | Notes           |
+|----------------------------------|------------ |-------|-----|--------------------|-----------------|
+| Till Adams (terrestris)          | @tilladams  | x     | all |   | no coding, only for organization |
+| Bart van den Eijnden (Boundless) | @bartvde    |       | all |   |                                  |
+| Marc Jansen (terrestris)         | @marcjansen | x     | all | x | accomodation privately organized |
+| Christian Mayer (meggsimum)      | @chrismayer | x     | all | x | accomodation organized           |
+| Kai Volland (terrestris)         | @KaiVolland | x     | all |   |                                  |
+| Johannes Weskamm (terrestris)    | @weskamm    | x     | all |   |                                  |
+| Lars-Christian Timm (ISB AG)     |             | x     | all |   |                                  |
+| Benjamin Thurm                   | @bentrm     | x     | all | x | accomodation privately organized |
+| Thanassis Mantes <br>
+  (Greece, web mapping enthusiast) |             |       | all |   |                                  |
+| Thomas Wanderer (DLR)            |             | x     |17/18|   |                                  |
 
 ##Objectives
 
