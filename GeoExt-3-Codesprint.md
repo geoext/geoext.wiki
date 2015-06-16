@@ -75,7 +75,7 @@ Participants:
 |                                  | username    |on-site|days |need accomodation   | Notes           |
 |----------------------------------|------------ |-------|-----|--------------------|-----------------|
 | Till Adams (terrestris)          | @tilladams  | x     | all |   | no coding, only for organization |
-| Bart van den Eijnden (Boundless) | @bartvde    | x     | all |   |                                  |
+| Bart van den Eijnden (Boundless) | @bartvde    | x     |17/18| x | accommodation organized          |
 | Marc Jansen (terrestris)         | @marcjansen | x     | all | x | accomodation privately organized |
 | Christian Mayer (meggsimum)      | @chrismayer | x     | all | x | accomodation organized           |
 | Kai Volland (terrestris)         | @KaiVolland | x     | all |   |                                  |
