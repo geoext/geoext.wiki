@@ -4,7 +4,7 @@
 * Example architecture P2
   * possibly jsfiddle
   * possibly temptaed
-* remote sencha package repository on gh-pages or sth. P1
+* remote sencha package repository on gh-pages or sth. P1 --> @marcjansen
 * [x] API docs --> jsduck
 * custom openlayers build from dependencies P3
   * possibbly tutorial
@@ -14,11 +14,11 @@
 * [x] coverage increase
 * README P2
 * Homepage gh-pages P2
-* geoext.org P1
+* geoext.org P1 --> @chrismayer
   * contact @elemoine
 * Discuss mailinglist architecture P2
 * Vector logo P3
-* Mobile! P1
+* Mobile! P1 
   * Mobile/desktop/integrated exampole
   * plus tutorial?
   * mobile optimized UI-components
@@ -37,33 +37,33 @@
 
 
 # Functional objectives
-  * Map P1
+  * Map P1 --> @weskamm
     * switch inheritance to component?
   * feature grid P1 --> @bentrm
     * connected to map
   * Printing P2
-    * models
+    * models 
     * no longer plugins?
     * Vector styles 2 Mapfish Print --> check this
-  * Tree P1
-    * related Layermodels
+  * Tree P1 
+    * related Layermodels --> @bentrm / @KaiVolland
   * popups P3
     * no top priority
-    * maybe example with overlays P1
+    * maybe example with overlays P1  --> @chrismayer
       * maybe even render to?
   * Actions P3
      * examples for interactions possibly enough
   * observable property tools... name TBD P2
     * opacity, hue, ...
     * probably connected to models
-  * wfs P1 (but delayed)
+  * wfs P1 (but delayed)  --> @bartvde
     * stores, edit, transaction 
     * super important, but related top jsonix / formats discussion
   * permalink P3
     * evaluate extjs routing
     * state provider?
     * maybe example
-  * feature renderer P1
+  * feature renderer P1 --> @bartvde
     * Bart
   * GeoCharts P2
     * Ext charts on the map P
@@ -72,7 +72,6 @@
   * i18n / l…n P1
     * don't stanb in the way
     * provide dutch locale file
-
 
 
 
