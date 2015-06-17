@@ -128,6 +128,8 @@ The sprinters will be available at the GeoExt IRC channel
 
 At the beginning of the sprint (ca. 09:30 h CEST on 17th of June) the sprinters will also connect via Skype. Connection details will be announced by the above mentioned IRC chat.
 
+For skype, simply contact `terrestris.jansen`, and we'll add you to the group video call.
+
 ####What do we have / what do you need?
    - You should bring your own computer
    - We have a full appointed conference room with WIFI, presentation screen, chairs and desks, etc.
