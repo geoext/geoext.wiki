@@ -15,7 +15,7 @@
 * README P2
 * Homepage gh-pages P2
 * geoext.org P1 --> @chrismayer
-  * contact @elemoine
+  * [x] contact @elemoine (waiting for response)
 * Discuss mailinglist architecture P2
 * Vector logo P3
 * Mobile! P1 
