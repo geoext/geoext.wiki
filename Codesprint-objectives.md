@@ -12,7 +12,7 @@
   * [x] Getting started for devs and
   * users P2
 * [x] coverage increase
-* README P1
+* README P2
 * Homepage gh-pages P2
 * geoext.org P1
   * contact @elemoine
@@ -31,6 +31,9 @@
 * conventions P1
   * property name => maps to tree item name
   * id missing etc. fid...
+  * multiple xtypes
+    * one like in GX2
+    * one representing the package structure of the class
 
 
 # Functional objectives
