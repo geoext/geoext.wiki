@@ -80,7 +80,7 @@ Participants:
 | Christian Mayer (meggsimum)      | @chrismayer | x     | all | x | accomodation organized           |
 | Kai Volland (terrestris)         | @KaiVolland | x     | all |   |                                  |
 | Johannes Weskamm (terrestris)    | @weskamm    | x     | all |   |                                  |
-| Lars-Christian Timm (ISB AG)     | @sunlightsurfer| x     | all |   |                               |
+| Lars-Christian Timm (ISB AG)     | @ltimm      | x     | all |   |                                  |
 | Benjamin Thurm                   | @bentrm     | x     | all | x | accomodation privately organized |
 | Thanassis Mantes <br>
   (Greece, web mapping enthusiast) | @mantesat   |       | all |   |                                  |
