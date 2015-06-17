@@ -1,71 +1,73 @@
 # Meta objective / non-functional
 
-* Testsuite
-* Example architecture
+*  [x] Testsuite
+* Example architecture P2
   * possibly jsfiddle
   * possibly temptaed
-* remote sencha package repository on gh-pages or sth.
-* API docs
-* custom openlayers build from dependencies
+* remote sencha package repository on gh-pages or sth. P1
+* [x] API docs --> jsduck
+* custom openlayers build from dependencies P3
   * possibbly tutorial
 * Tutorials
-  * Getting  started for devs and
-  * users 
-* coverage increase
-* README
-* Homepage gh-pages
-* geoext.org
+  * [x] Getting started for devs and
+  * users P2
+* [x] coverage increase
+* README P1
+* Homepage gh-pages P2
+* geoext.org P1
   * contact @elemoine
-* Discuss mailinglist architecture
-* Vector logo
-* Mobile!
+* Discuss mailinglist architecture P2
+* Vector logo P3
+* Mobile! P1
   * Mobile/desktop/integrated exampole
   * plus tutorial?
   * mobile optimized UI-components
   * maybe sub package
-* missing ogc formats / jsonix?
+* discuss missing ogc formats / jsonix? P1
   * wfs capabilities
   * wfs*
-* utility package for ol3 / custom events methoids
-* double check overnesting
-* conventions
-  * property ame => mapps to trre item name
+* utility package for ol3 / custom events methods P3 
+* double check overnesting P1
+* conventions P1
+  * property name => maps to tree item name
   * id missing etc. fid...
 
 
 # Functional objectives
-  * Map
+  * Map P1
     * switch inheritance to component?
-  * feature grid
+  * feature grid P1 --> @bentrm
     * connected to map
-  * Printing
+  * Printing P2
     * models
     * no longer plugins?
-  * Tree
+    * Vector styles 2 Mapfish Print --> check this
+  * Tree P1
     * related Layermodels
-  * popups
+  * popups P3
     * no top priority
-    * maybe example with overlays
+    * maybe example with overlays P1
       * maybe even render to?
-  * Actions
+  * Actions P3
      * examples for interactions possibly enough
-  * observable property tools... name TBD
+  * observable property tools... name TBD P2
     * opacity, hue, ...
     * probably connected to models
-  * wfs 
+  * wfs P1 (but delayed)
     * stores, edit, transaction 
     * super important, but related top jsonix / formats discussion
-  * permalink
+  * permalink P3
     * evaluate extjs routing
     * state provider?
     * maybe example
-  * feature renderer
+  * feature renderer P1
     * Bart
-  * Ext charts on the map
-  * Elevation models in charts
-  * sld  mapping to styling objects and vice versa
-  * i18n / l…n
-    * don't stanbd in the way
+  * GeoCharts P2
+    * Ext charts on the map P
+    * Elevation models in charts
+  * SLD mapping to styling objects and vice versa P2 (after print)
+  * i18n / l…n P1
+    * don't stanb in the way
     * provide dutch locale file
 
 
