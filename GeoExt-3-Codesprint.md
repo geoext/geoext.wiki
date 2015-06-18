@@ -82,8 +82,7 @@ Participants:
 | Johannes Weskamm (terrestris)    | @weskamm    | x     | all |   |                                  |
 | Lars-Christian Timm (ISB AG)     | @ltimm      | x     | all |   |                                  |
 | Benjamin Thurm                   | @bentrm     | x     | all | x | accomodation privately organized |
-| Thanassis Mantes <br>
-  (Greece, web mapping enthusiast) | @mantesat   |       | all |   |                                  |
+| Thanassis Mantes <br> (Greece, web mapping enthusiast) | @mantesat   |       | all |   |                                  |
 | Thomas Wanderer (DLR)            | @wandth     | x     |17/18|   |                                  |
 
 ##Objectives
