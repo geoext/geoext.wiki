@@ -1,10 +1,11 @@
 # Meta objective / non-functional
 
-*  [x] Testsuite
+* [x] Testsuite
 * Example architecture P2
   * possibly jsfiddle
-  * possibly temptaed
-* remote sencha package repository on gh-pages or sth. P1 --> @marcjansen
+  * possibly templated
+    * [x] done for the creation
+* [x] remote sencha package repository on gh-pages or sth. P1 --> @marcjansen
 * [x] API docs --> jsduck
 * custom openlayers build from dependencies P3
   * possibbly tutorial
@@ -18,7 +19,7 @@
   * [x] contact @elemoine (waiting for response)
 * Discuss mailinglist architecture P2
 * Vector logo P3
-* Mobile! P1 
+* Mobile! P1 @weskamm
   * Mobile/desktop/integrated exampole
   * plus tutorial?
   * mobile optimized UI-components
@@ -37,7 +38,7 @@
 
 
 # Functional objectives
-  * Map P1 --> @weskamm
+  * [x] Map P1 --> @weskamm
     * switch inheritance to component?
   * feature grid P1 --> @bentrm
     * connected to map
@@ -72,7 +73,6 @@
   * i18n / l…n P1
     * don't stanb in the way
     * provide dutch locale file
-
 
 
 
