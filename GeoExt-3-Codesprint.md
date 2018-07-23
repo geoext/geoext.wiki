@@ -1,4 +1,4 @@
-##Idea
+## Idea
 
 GeoExt is based upon the frameworks ExtJS and OpenLayers. While GeoExt has been migrated to support 
 several ExtJS major versions (From 3 -> 4 -> 5) within the last years the OpenLayers support has been 
@@ -11,7 +11,7 @@ would also guarantee the sustainability and ensure a contemporary ongoing of the
 
 As mentioned above OpenLayers 3 is a complete re-write and therfore the changes in GeoExt will be enormous and need to be settled on a well designed foundation. So the idea came up to organize a codesprint to ensure the GeoExt devs can meet each other in person and discuss and develop the base for the new "GeoExt 3".
 
-##Sponsors
+## Sponsors
 The following agencies and companies are sponsoring this codesprint either by providing developer manpower or by money donations (alphabetical order): 
 
 **[Bistum Eichstätt](http://www.bistum-eichstaett.de/)**
@@ -34,7 +34,7 @@ _**Thank you for supporting GeoExt!**_
 
 If you are also interested in sponsoring this codesprint see the next section below.
 
-##Financing
+## Financing
 
 To run the sprint properly the GeoExt community needs some sponsorship for food and accomodation of the sprinters.
 If you are interested in sponsoring the GeoExt 3 sprint you can transfer money to the bank account of the FOSSGIS e.V with the reference "GeoExt 3". 
@@ -54,17 +54,17 @@ Reference "GeoExt 3"
 ```
 
 
-##When?
+## When?
 
 From 17th to 19th of June 2015, We'll start at 09:00 h (CEST) in the morning.
 
 
-##Where?
+## Where?
 
 terrestris office rooms, [Pützchens Chaussee 56 in Bonn, Germany](http://apps.meggsimum.de/shareloc/share.html?zoom=17&X=7.139463270397631&Y=50.742075391158124&marker=50.742284162922545,7.139157498569931).
 
 
-##Who?
+## Who?
 
 Everybody who is interested in developing GeoExt is invited to participate. Remote work and communication  should also be possible via Skype, IRC, et. al. (See section ['Organizational Hints'](https://github.com/geoext/geoext3/wiki/GeoExt-3-Codesprint#organizational-hints))
 
@@ -85,7 +85,7 @@ Participants:
 | Thanassis Mantes <br> (Greece, web mapping enthusiast) | @mantesat   |       | all |   |                                  |
 | Thomas Wanderer (DLR)            | @wandth     | x     |17/18|   |                                  |
 
-##Objectives
+## Objectives
 
 * Lower the participation barrier
 * Identify common development targets
@@ -117,9 +117,9 @@ Participants:
 * Discuss roadmap and create todo-list
 
 
-##Organizational Hints
+## Organizational Hints
 
-####Connect to the sprint remotely
+#### Connect to the sprint remotely
 The sprinters will be available at the GeoExt IRC channel
 
    - Server: irc.freenode.net
@@ -129,7 +129,7 @@ At the beginning of the sprint (ca. 09:30 h CEST on 17th of June) the sprinters 
 
 For skype, simply contact `terrestris.jansen`, and we'll add you to the group video call.
 
-####What do we have / what do you need?
+#### What do we have / what do you need?
    - You should bring your own computer
    - We have a full appointed conference room with WIFI, presentation screen, chairs and desks, etc.
    - We will offer some snacks for lunch
@@ -139,15 +139,15 @@ For skype, simply contact `terrestris.jansen`, and we'll add you to the group vi
 
 We'll dine and drink at [Brauhaus Bönnsch](http://www.boennsch.de/), on Thursday, the 18th. The party starts at 20:00h. [Show location on a map...](http://apps.meggsimum.de/shareloc/share.html?zoom=19&X=7.097192902543729&Y=50.736908570535036&bgLayer=osm.base&marker=50.736842367111535,7.097337741830536)
 
-####How to reach the sprint
+#### How to reach the sprint
 
-#####by bus (from Bonn Main Station)
+##### by bus (from Bonn Main Station)
    - The bus station is on the opposite side of the main station approx. 200m on the right
    - Take Line 608 (direction "Birlinghoven") or line 609 (direction "Holzlar Gielgen")
    - Get off at bus stop 'Röhfeldstraße Ost'
    - The office rooms (house number 56) are directly at the bus stop
 
-#####by car (from direction Cologne)
+##### by car (from direction Cologne)
    - Follow the A555 until the exit 6 and go towards Siegburg / A565 to the A565
    - After about 5 km turn off at exit 1-Beuel on the A59 towards Königswinter
    - Leave A59 at exit 41 towards Siegburgerstraße / L83
@@ -156,7 +156,7 @@ We'll dine and drink at [Brauhaus Bönnsch](http://www.boennsch.de/), on Thursda
    - After 600m turn left onto the Pützchens Chaussee / K8
    - The office rooms (house number 56) are located after about 300 meters on the right
 
-#####by car (from direction  Ruhrgebiet, Frankfurt, Siegburg)
+##### by car (from direction  Ruhrgebiet, Frankfurt, Siegburg)
    - Take the A59 and take the exit 41 towards Siegburgerstraße / L83
    - Keep right at the fork and follow the signs to the city of Bonn-Beuel
    - After 200m turn into the Siegburgerstraße / L83
